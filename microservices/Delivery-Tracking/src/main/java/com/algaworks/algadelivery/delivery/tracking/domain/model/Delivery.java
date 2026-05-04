@@ -71,10 +71,6 @@ public class Delivery {
         this.setPlacedAt(OffsetDateTime.now());
     }
 
-
-
-
-
     public void pickUp(UUID courierId){
         this.setCourierId(courierId);
         this.setStatus(DeliveryStatus.IN_TRANSIT);
@@ -111,7 +107,7 @@ public class Delivery {
             throw new DomainException();
         }
 
-        if(getStatus().equals(DeliveryStatus.DRAFT)){
+        if(!getStatus().equals(DeliveryStatus.DRAFT)){
             throw new DomainException();
         }
     }
