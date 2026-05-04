@@ -17,7 +17,7 @@ public class AssignedDelivery {
     private OffsetDateTime assignedAt;
 
 
-    private static AssignedDelivery pending(UUID deliveryId){
+     static AssignedDelivery pending(UUID deliveryId){
         AssignedDelivery delivery = new AssignedDelivery();
 
         delivery.setId(deliveryId);
